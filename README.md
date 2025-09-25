@@ -1,23 +1,32 @@
-# Flutter app in Zapp!
+Nama Marlon latuukng juwe s
 
-A new Flutter project built with Zapp!
 
-----
+Nim: 2309106072
 
-> To learn how to use Zapp! check out the [documentation](https://docs.zapp.run)
 
-----
+1
 
-## Getting Started
+<img width="806" height="910" alt="Screenshot 2025-09-25 173959" src="https://github.com/user-attachments/assets/f4880360-7700-4eab-8ca4-ec44461a9b44" />
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+2
+
+<img width="794" height="844" alt="Screenshot 2025-09-25 174018" src="https://github.com/user-attachments/assets/3e55edba-df23-4aa0-89a4-16ed737a721b" />
+
+
+
+
+3
+
+<img width="798" height="895" alt="Screenshot 2025-09-25 174026" src="https://github.com/user-attachments/assets/7ba7e875-34db-4e8e-bddf-af322b575761" />
+
+
+
+4
+
+
+<img width="801" height="903" alt="Screenshot 2025-09-25 174033" src="https://github.com/user-attachments/assets/490b3f59-a2ba-4bbd-8f37-b9d0e8a494fe" />
+
 
